@@ -215,10 +215,10 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       
       .. Wario Land: Super Mario Land 3 (1994, Game Boy)
       
-      //"Rice Beach (Main Theme) - Wario Land: Super Mario Land 3",
+      //"Ripple Course (Main Theme) - Wario Land: Super Mario Land 3",
       //"Kitchen Island (World Map) - Wario Land: Super Mario Land 3",
-      //D//"Underwater Course - Wario Land: Super Mario Land 3",
-      //"Train Course - Wario Land: Super Mario Land 3",
+      //D//"Lake Asparagus Course (Underwater) - Wario Land: Super Mario Land 3",
+      //"High Speed Train Course - Wario Land: Super Mario Land 3",
       //"Staff Roll - Wario Land: Super Mario Land 3",
       
       .. Wario's Woods (1994, NES)
@@ -265,7 +265,7 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       Mario's Picross (1995, Game Boy)
       
       "Title Screen - Mario's Picross",
-      //"Star Picross - Mario's Picross",
+      //"Star Course - Mario's Picross",
       //6//"Time Trial - Mario's Picross",
       "How To Play - Mario's Picross",
       
@@ -653,7 +653,7 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       Paper Mario (2000, N64)
       
       "Title Screen - Paper Mario (N64)",
-      "Main Menu - Paper Mario (N64)",
+      "Choose A File - Paper Mario (N64)",
       "A Party At Peach's Castle - Paper Mario (N64)",
       "March Ahead - Paper Mario (N64)",
       "Goomba Village - Paper Mario (N64)",
@@ -678,11 +678,11 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       "Crystal Palace Crawl - Paper Mario (N64)",
       //E//"Freeze! - Paper Mario (N64)",
       "Shooting Star Summit - Paper Mario (N64)",
-      "Cloudy Climb - Paper Mario (N64)",
+      "Soft And Fluffy (Cloudy Climb) - Paper Mario (N64)",
       //"Wish Of The Princess - Paper Mario (N64)",
       //E//"King Of The Koopas - Paper Mario (N64)",
       //D//"Victory Parade (Staff Roll) - Paper Mario (N64)",
-      "Mario And Peach - Paper Mario (N64)",
+      "Mario And Peach's Theme - Paper Mario (N64)", 
 
       .E. Mario Artist: Polygon Studio (2000, N64)
 
@@ -1167,7 +1167,7 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       Mario Kart DS (2005, DS)
       
       "Title Screen - Mario Kart DS",
-      "Main Menu - Mario Kart DS",
+      "Mode Select (Main Menu) - Mario Kart DS",
       "Options - Mario Kart DS",
       "Figure 8 Circuit / Mario Circuit - Mario Kart DS",
       //"Yoshi Falls - Mario Kart DS",
@@ -1185,9 +1185,9 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       "Rainbow Road - Mario Kart DS",
       "GBA Sky Garden - Mario Kart DS",
       "Battle Mode - Mario Kart DS",
-      //"Mission Mode - Mario Kart DS",
-      //D//"Boss Battle - Mario Kart DS",
-      //9//"WiFi Menu - Mario Kart DS",
+      //"Missions (Collect All Coins!) - Mario Kart DS",
+      //D//"Missions (Boss Stage) - Mario Kart DS",
+      //9//"Nintendo WFC (WiFi Menu) - Mario Kart DS",
       //9//"Records - Mario Kart DS",
       "Staff Roll - Mario Kart DS",
       
@@ -1516,7 +1516,7 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       //D//"Losing Results - Mario Kart Wii",
       //D//"Winning Results - Mario Kart Wii",
       //9//"Spectating - Mario Kart Wii",
-      //9//"WiFi Menu - Mario Kart Wii",
+      //9//"Nintendo WFC (WiFi Menu) - Mario Kart Wii",
       //9//"Galaxy Colosseum/Galaxy Arena - Mario Kart Wii",
       "Options - Mario Kart Wii",
       "Mario Kart Channel - Mario Kart Wii",
@@ -1799,7 +1799,7 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       "Rainbow Road - Mario Kart 7",
       //"SNES Rainbow Road - Mario Kart 7",
       //9//"Spectating - Mario Kart 7",
-      //9//"WiFi Menu - Mario Kart 7",
+      //9//"Selection Screen (Online) - Mario Kart 7",
       "Staff Roll - Mario Kart 7",
       
       Mario Party 9 (2012, Wii)
@@ -2747,10 +2747,10 @@ This is a text document for internal use. It lists all the songs in Mario Heardl
       
       //8//"Title Screen - WarioWare: Move It!",
       //8//"Museum - WarioWare: Move It!",
-      //8//"Form Explanation - WarioWare: Move It!",
-      //8//"Super Wario Dance Company - WarioWare: Move It!",
-      //8//"Megagame Muscles - WarioWare: Move It!",
-      //8//"Pyoro W - WarioWare: Move It!",
+      //8//"Form Guide - WarioWare: Move It!",
+      //8//"Super Wario Dance Company (Boss) - WarioWare: Move It!",
+      //8//"Megagame Muscles (Success) - WarioWare: Move It!",
+      //8//"Pyoro W (Phases 1 To 3) - WarioWare: Move It!",
       
       .8. Super Mario RPG (2023, Switch)
       
