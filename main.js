@@ -115,9 +115,9 @@
 "Jungle - New Super Mario Bros. Wii",//08-06-22
 "Title Screen - Paper Mario (N64)",//08-07-22
 "Ghost Gulping - Paper Mario (N64)",//08-08-22
-"Cloudy Climb - Paper Mario (N64)",//08-09-22
+"Soft And Fluffy (Cloudy Climb) - Paper Mario (N64)",//08-09-22
 "Shooting Star Summit - Paper Mario (N64)",//08-10-22
-"Main Menu - Paper Mario (N64)",//08-11-22
+"Choose A File - Paper Mario (N64)",//08-11-22
 "Welcome To Yoshi's Village - Paper Mario (N64)",//08-12-22
 "Cold Reception In Shiver City - Paper Mario (N64)",//08-13-22
 "GBA Cheese Land - Mario Kart 8",//08-14-22
@@ -764,10 +764,10 @@
 "Main Menu - Mario Superstar Baseball",//05-16-24
 "Funky The Main Monkey - Donkey Kong Country 2: Diddy's Kong Quest",//05-17-24
 "Toad Highlands - Mario Golf (N64)",//05-18-24
-"WiFi Menu - Mario Kart DS",//05-19-24
-"WiFi Menu - Mario Kart Wii",//05-20-24
+"Nintendo WFC (WiFi Menu) - Mario Kart DS",//05-19-24
+"Nintendo WFC (WiFi Menu) - Mario Kart Wii",//05-20-24
 "Distribution Center - WarioWare D.I.Y.",//05-21-24
-"WiFi Menu - Mario Kart 7",//05-22-24
+"Selection Screen (Online) - Mario Kart 7",//05-22-24
 "Spectating - Mario Kart 7",//05-23-24
 "Selection Screen (Online) - Mario Kart 8",//05-24-24
 "Spectating - Mario Kart 8",//05-25-24
@@ -824,7 +824,7 @@
 "Petal Isles - Super Mario Bros. Wonder",//07-15-24
 "Main Theme (Level Select) - Wario Land: Shake It!",//07-16-24
 "Forever In The Plains (Inside Bowser) - Mario & Luigi: Bowser's Inside Story (DS)",//07-17-24
-"Form Explanation - WarioWare: Move It!",//07-18-24
+"Form Guide - WarioWare: Move It!",//07-18-24
 "Turtle Bridge - Game & Watch Gallery 3",//07-19-24
 "Kongo Jungle - Super Smash Bros. (N64)",//07-20-24
 "Stage BGM 3 (Underwater) - Virtual Boy Wario Land",//07-21-24
@@ -840,7 +840,7 @@
 "Rainbow Road - Mario Kart 8",//07-31-24
 "Staff Roll (Super Mario 64) - Mario & Sonic at the Sochi 2014 Olympic Winter Games",//08-01-24
 "World 1 (Simian Segue) - DK: King Of Swing",//08-02-24
-"Rice Beach (Main Theme) - Wario Land: Super Mario Land 3",//08-03-24
+"Ripple Course (Main Theme) - Wario Land: Super Mario Land 3",//08-03-24
 "Hammer Bros. - Super Mario Bros. 3 (NES)",//08-04-24
 "GBA Peach Circuit - Mario Kart Tour",//08-05-24
 "Isle Delfino - Super Mario Sunshine",//08-06-24
@@ -873,7 +873,7 @@
 "Peach March (Trailer Theme) - Princess Peach: Showtime!",//09-02-24
 "Squizzard - Super Mario Galaxy 2",//09-03-24
 "Pandemonium (Flinger Painting, Hazard Hold, etc) - Mario Party 9",//09-04-24
-"Megagame Muscles - WarioWare: Move It!",//09-05-24
+"Megagame Muscles (Success) - WarioWare: Move It!",//09-05-24
 "Match Results - Super Mario Strikers",//09-06-24
 "Puzzle Room - Wario Land 4",//09-07-24
 "Airship - Super Mario Bros. Wonder",//09-08-24
@@ -1019,7 +1019,7 @@
 "Yoshi's Stage - Tetris Attack (SNES)",//01-26-25
 "Evershade Valley - Luigi's Mansion 2",//01-27-25
 "Title Screen [Mario Party 1] - Mario Party Superstars",//01-28-25
-"Mission Mode - Mario Kart DS",//01-29-25
+"Missions (Collect All Coins!) - Mario Kart DS",//01-29-25
 "Warp Zone (World 9) - Super Mario Bros. 3 (NES)",//01-30-25
 "King Bowser - Super Mario Galaxy",//01-31-25
 "DK Island Swing - Donkey Kong Country (SNES)",//02-01-25
@@ -1178,7 +1178,7 @@
 "Cosmic Cove Galaxy - Super Mario Galaxy 2",//07-04-25
 "Bowser's Magma Mountain - Mario Party (N64)",//07-05-25
 "London Loop - Mario Kart Tour",//07-06-25
-"Underwater Course - Wario Land: Super Mario Land 3",//07-07-25
+"Lake Asparagus Course (Underwater) - Wario Land: Super Mario Land 3",//07-07-25
 "Rainbow Cruise (Super Mario 64 ~ Slider) - Super Smash Bros. Melee",//07-08-25
 "Shining Falls (World 3) - Super Mario Bros. Wonder",//07-09-25
 "This Is Booster Tower - Super Mario RPG: Legend Of The Seven Stars",//07-10-25
@@ -1753,7 +1753,7 @@
 "Pipe Land (World 7) [Super Mario Bros. 3] - Super Mario All-Stars",
 "Ending [Super Mario Bros. 3] - Super Mario All-Stars",//04-16
 "Pipe Island - Yoshi's Safari",
-"Train Course - Wario Land: Super Mario Land 3",
+"High Speed Train Course - Wario Land: Super Mario Land 3",
 "Staff Roll - Wario Land: Super Mario Land 3",
 "Forest - Donkey Kong '94",
 "Staff Roll (Super Game Boy) - Donkey Kong '94",
@@ -1761,7 +1761,7 @@
 "Fear Factory - Donkey Kong Country (SNES)",
 "The Credits Concerto (Staff Roll) - Donkey Kong Country (SNES)",
 "Round Game - Wario's Woods (SNES)",
-"Star Picross - Mario's Picross",
+"Star Course - Mario's Picross",
 "Aquatic Ambiance - Donkey Kong Land",
 "Match Results - Mario's Tennis (Virtual Boy)",
 "Big Boss - Super Mario World 2: Yoshi's Island",
@@ -1827,7 +1827,7 @@
 "Koopa Village - Paper Mario (N64)",
 "Crystal Palace Crawl - Paper Mario (N64)",//12-22
 "Victory Parade (Staff Roll) - Paper Mario (N64)",
-"Mario And Peach - Paper Mario (N64)",//04-04
+"Mario And Peach's Theme - Paper Mario (N64)",//04-04
 "Woody Woods - Mario Party 3",//05-19
 "Let's Get A Move On (Aces High, Ridiculous Relay, etc) - Mario Party 3",//01-23
 "Staff Roll - Mario Party 3",
@@ -1908,11 +1908,11 @@
 "Cascade Capers - Donkey Kong Country 3 (GBA)",
 "Pagoda Peak - Mario Party 7",//11-07
 "Pyramid Park - Mario Party 7",
-"Main Menu - Mario Kart DS",//03-23
+"Mode Select (Main Menu) - Mario Kart DS",//03-23
 "Figure 8 Circuit / Mario Circuit - Mario Kart DS",
 "Desert Hills - Mario Kart DS",//10-06
 "DK Pass - Mario Kart DS",//06-14
-"Boss Battle - Mario Kart DS",
+"Missions (Boss Stage) - Mario Kart DS",
 "Pipeline Central Intro - Super Mario Strikers",
 "Peach's Castle - Mario & Luigi: Partners In Time",
 "The Time Machine - Mario & Luigi: Partners In Time",
@@ -2210,8 +2210,8 @@
 "Zappy Zone Wonder (Super Mario 64 ~ Metal Mario) - Super Mario Bros. Wonder",
 "Special World - Super Mario Bros. Wonder",
 "Starry Staff Wonder (Staff Roll) - Super Mario Bros. Wonder",
-"Super Wario Dance Company - WarioWare: Move It!",
-"Pyoro W - WarioWare: Move It!",
+"Super Wario Dance Company (Boss) - WarioWare: Move It!",
+"Pyoro W (Phases 1 To 3) - WarioWare: Move It!",
 "Let's Try! (File Select) - Super Mario RPG (Switch)",
 "Where To? (World Map) - Super Mario RPG (Switch)",
 "Battling Monsters (Enemy Battle) - Super Mario RPG (Switch)",
@@ -2778,7 +2778,7 @@
           },
           {
             url: "https://soundcloud.com/iruy-otudser/cloudy-climb-paper-mario-2000",
-            answer: "Cloudy Climb - Paper Mario (N64)",
+            answer: "Soft And Fluffy (Cloudy Climb) - Paper Mario (N64)",
           },
           {
             url: "https://soundcloud.com/civ-nohp/shooting-star-summit-paper-mario-2000",
@@ -2786,7 +2786,7 @@
           },
           {
             url: "https://soundcloud.com/civ-nohp/main-menu-paper-mario-2000",
-            answer: "Main Menu - Paper Mario (N64)",
+            answer: "Choose A File - Paper Mario (N64)",
           },
           {
             url: "https://soundcloud.com/civ-nohp/welcome-to-yoshis-village-2-paper-mario-2000",
@@ -5374,11 +5374,11 @@
           },
           {
             url: "https://soundcloud.com/vgmplanet/wifi-menu",
-            answer: "WiFi Menu - Mario Kart DS",
+            answer: "Nintendo WFC (WiFi Menu) - Mario Kart DS",
           },
           {
             url: "https://soundcloud.com/user-675036643/mario-kart-wii-ost-wi-fi-menu",
-            answer: "WiFi Menu - Mario Kart Wii",
+            answer: "Nintendo WFC (WiFi Menu) - Mario Kart Wii",
           },
           {
             url: "https://soundcloud.com/vgmplanet/ntr-uorj-jpn-015f",
@@ -5386,7 +5386,7 @@
           },
           {
             url: "https://soundcloud.com/vgmplanet/wi-fi-menu",
-            answer: "WiFi Menu - Mario Kart 7",
+            answer: "Selection Screen (Online) - Mario Kart 7",
           },
           {
             url: "https://soundcloud.com/vgmplanet/spectator-race",
@@ -5614,7 +5614,7 @@
           },
           {
             url: "https://soundcloud.com/superninjigalaxy/form-explanation-warioware",
-            answer: "Form Explanation - WarioWare: Move It!",
+            answer: "Form Guide - WarioWare: Move It!",
           },
           {
             url: "https://soundcloud.com/game-and-watch-gallery/gw3-turtle-bridge",
@@ -5678,7 +5678,7 @@
           },
           {
             url: "https://soundcloud.com/vgmplanet/04-stage-theme-i",
-            answer: "Rice Beach (Main Theme) - Wario Land: Super Mario Land 3",
+            answer: "Ripple Course (Main Theme) - Wario Land: Super Mario Land 3",
           },
           {
             url: "https://soundcloud.com/vgmplanet/19-track-19-30891404",
@@ -5810,7 +5810,7 @@
           },
           {
             url: "https://soundcloud.com/superninjigalaxy/megagame-muscles-english",
-            answer: "Megagame Muscles - WarioWare: Move It!",
+            answer: "Megagame Muscles (Success) - WarioWare: Move It!",
           },
           {
             url: "https://soundcloud.com/superninjigalaxy/match-results-super-mario-strikers",
@@ -6394,7 +6394,7 @@
           },
           {
             url: "https://soundcloud.com/3nintendo/mission-mode",
-            answer: "Mission Mode - Mario Kart DS",
+            answer: "Missions (Collect All Coins!) - Mario Kart DS",
           },
           {
             url: "https://soundcloud.com/simplepro/warp-zone-super-mario-bros-3",
@@ -7030,7 +7030,7 @@
           },
           {
             url: "https://soundcloud.com/warioland123/underwater-course",
-            answer: "Underwater Course - Wario Land: Super Mario Land 3",
+            answer: "Lake Asparagus Course (Underwater) - Wario Land: Super Mario Land 3",
           },
           {
             url: "https://soundcloud.com/super-smash-bros-anthology-900815746/040-slide",
